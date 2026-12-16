@@ -39,4 +39,4 @@ py -m twine check dist/*
 
 Публикация выполняется командой `py -m twine upload --repository testpypi dist/*` после настройки аккаунта TestPyPI и API-токена. Имя пакета и адрес страницы нужно проверить после публикации. Ссылка на исходный код указана в `pyproject.toml`; папка ЛР-2 появится в репозитории после загрузки работы.
 
-Ссылка на пакет TestPyPI: публикация ещё не выполнена.
+Пакет опубликован в TestPyPI: [devork19-openweather 0.1.0](https://test.pypi.org/project/devork19-openweather/0.1.0/).
